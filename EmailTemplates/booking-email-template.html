@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxStay Hotels - Booking Confirmation</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8fafc; font-family: Arial, sans-serif; -webkit-font-smoothing: antialiased;">
+    <!-- Email container -->
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" bgcolor="#f8fafc" style="padding: 20px;">
+        <tr>
+            <td align="center">
+                <!-- Main content container -->
+                <table width="600" border="0" cellspacing="0" cellpadding="0" bgcolor="#ffffff" style="border-radius: 8px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); max-width: 600px;">
+                    <!-- Header -->
+                    <tr>
+                        <td style="padding: 24px 32px; border-bottom: 1px solid #e2e8f0;">
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                                <tr>
+                                    <td>
+                                        <table border="0" cellspacing="0" cellpadding="0" align="left">
+                                            <tr>
+                                                <td style="font-size: 20px; font-weight: 600; color: #1e293b;">
+                                                    📅 LuxStay Hotels
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <table border="0" cellspacing="0" cellpadding="0" align="right">
+                                            <tr>
+                                                <td style="background-color: #22c55e; color: white; padding: 4px 16px; border-radius: 999px; font-size: 14px;">
+                                                    Confirmed
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Main Content -->
+                    <tr>
+                        <td style="padding: 24px 32px;">
+                            <h1 style="font-size: 30px; font-weight: 700; color: #1e293b; margin: 0 0 16px 0;">Your Booking is Confirmed!</h1>
+                            <p style="color: #475569; line-height: 1.6; margin: 0 0 32px 0;">
+                                Thank you for choosing ConnectNow. We're looking forward to welcoming you.
+                                Below are your booking details.
+                            </p>
+
+                            <!-- Booking Details -->
+                            <table width="100%" border="0" cellspacing="0" cellpadding="24" bgcolor="#f8fafc" style="border-radius: 8px; margin-bottom: 32px;">
+                                <tr>
+                                    <td>
+                                        <h2 style="font-size: 20px; font-weight: 600; color: #1e293b; margin: 0 0 24px 0;">Booking Details</h2>
+                                        
+                                        <!-- Check-in/Check-out -->
+                                        <table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 16px;">
+                                            <tr>
+                                                <td width="24" style="vertical-align: top;">🗓️</td>
+                                                <td style="padding-left: 12px;">
+                                                    <p style="font-weight: 500; color: #334155; margin: 0;">Start Date / Start Time</p>
+                                                    <p style="color: #475569; margin: 4px 0;">${startTime}</p>
+                                                    <p style="color: #64748b; font-size: 14px; margin: 4px 0;">3 nights</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+
+                                        <!-- Address -->
+                                        <table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 16px;">
+                                            <tr>
+                                                <td width="24" style="vertical-align: top;">📍</td>
+                                                <td style="padding-left: 12px;">
+                                                    <p style="font-weight: 500; color: #334155; margin: 0;">Hotel Address</p>
+                                                    <p style="color: #475569; margin: 4px 0;">123 Luxury Avenue</p>
+                                                    <p style="color: #475569; margin: 4px 0;">New York, NY 10001</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+
+                                        <!-- Check-in Time -->
+                                        <table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 16px;">
+                                            <tr>
+                                                <td width="24" style="vertical-align: top;">⏰</td>
+                                                <td style="padding-left: 12px;">
+                                                    <p style="font-weight: 500; color: #334155; margin: 0;">Check-in Time</p>
+                                                    <p style="color: #475569; margin: 4px 0;">After 3:00 PM</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+
+                                        <!-- Room Details -->
+                                        <table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-top: 24px; border-top: 1px solid #e2e8f0; padding-top: 24px;">
+                                            <tr>
+                                                <td>
+                                                    <h3 style="font-size: 20px; font-weight: 600; color: #1e293b; margin: 0 0 16px 0;">Room Details</h3>
+                                                    <table width="100%" border="0" cellspacing="0" cellpadding="16" bgcolor="#ffffff" style="border: 1px solid #e2e8f0; border-radius: 8px;">
+                                                        <tr>
+                                                            <td>
+                                                                <p style="font-weight: 500; color: #334155; margin: 0;">Deluxe Ocean View Suite</p>
+                                                                <p style="color: #475569; margin: 4px 0;">2 Adults • King Bed</p>
+                                                                <p style="color: #475569; margin: 4px 0;">Booking Reference: #BOK789012</p>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Footer -->
+                    <tr>
+                        <td bgcolor="#f8fafc" style="padding: 24px 32px; border-bottom-left-radius: 8px; border-bottom-right-radius: 8px;">
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                                <tr>
+                                    <td align="center" style="padding-bottom: 24px;">
+                                        <a href="#" style="color: #3b82f6; text-decoration: none; padding: 0 8px;">Facebook</a>
+                                        <a href="#" style="color: #3b82f6; text-decoration: none; padding: 0 8px;">Twitter</a>
+                                        <a href="#" style="color: #3b82f6; text-decoration: none; padding: 0 8px;">LinkedIn</a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="font-size: 14px; color: #64748b; text-align: center;">
+                                        <p style="margin: 0;">This is a confirmed booking. Please keep this email for your records.</p>
+                                        <p style="margin: 8px 0 0 0;">
+                                            <a href="#" style="color: #3b82f6; text-decoration: none;">View Cancellation Policy</a>
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
